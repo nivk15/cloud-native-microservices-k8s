@@ -1,5 +1,3 @@
-# Name: Niv Kirshenbaum
-# ID: 315328336
 
 
 import requests
