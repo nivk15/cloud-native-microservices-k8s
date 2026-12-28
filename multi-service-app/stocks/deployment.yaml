@@ -27,6 +27,6 @@ spec:
         - name: MONGO_COLLECTION
           value: "stocks"
         - name: NINJA_API_KEY
-          value: "oQydR3/N3JtNsbmlMrkHhg==ZjKlUmwC9N9eYlXb"
+          value: "YOUR_API_KEY"
         - name: HOST
           value: "0.0.0.0"
